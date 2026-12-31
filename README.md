@@ -1,12 +1,16 @@
 # companion-module-sain-smart-relay
-See HELP.md and LICENSE
 
-**V0.0.1**
-* Initial Upload
-* Added the ability to turn relays on and off
-* Added presets for 4ch, 8ch and 16ch units
+Bitfocus Companion module. Switches the relays of SainSmart network relay boards.
 
-**V1.0.0**
-* Ready for release
+See [HELP.md](./companion/HELP.md), [CHANGELOG.md](./companion/CHANGELOG.md) and [LICENSE](./LICENSE).
 
-**To Do**
+## Development
+
+Requires Node.js 26 and Yarn 4 (via corepack).
+
+```sh
+yarn install
+yarn format    # prettier
+yarn test
+yarn package   # build the module package
+```
