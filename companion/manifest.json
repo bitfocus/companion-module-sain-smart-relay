@@ -1,0 +1,28 @@
+{
+	"$schema": "../node_modules/@companion-module/base/assets/manifest.schema.json",
+	"type": "connection",
+	"id": "sain-smart-relay",
+	"name": "sain-smart-relay",
+	"shortname": "Sain Relay",
+	"description": "Switches the relays of SainSmart network relay boards",
+	"version": "0.0.0",
+	"license": "MIT",
+	"repository": "git+https://github.com/bitfocus/companion-module-sain-smart-relay.git",
+	"bugs": "https://github.com/bitfocus/companion-module-sain-smart-relay/issues",
+	"maintainers": [
+		{
+			"name": "Andreas H. Thomsen",
+			"email": "mc-hauge@hotmail.com"
+		}
+	],
+	"runtime": {
+		"type": "node26",
+		"api": "nodejs-ipc",
+		"apiVersion": "0.0.0",
+		"entrypoint": "../src/main.js"
+	},
+	"legacyIds": [],
+	"manufacturer": "SainSmart",
+	"products": ["4 Channel Network Relay", "8 Channel Network Relay", "16 Channel Network Relay"],
+	"keywords": ["Relay"]
+}
